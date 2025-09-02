@@ -9,8 +9,8 @@
 .image-grid-wrapper {
   position: relative;
   overflow-y: hidden;
-  --x-offset: -50px;
-  --y-offset: -50px;
+  /* --x-offset: -50px;
+  --y-offset: -50px; */
   scroll-snap-type: x mandatory;
 }
 
@@ -38,7 +38,7 @@
   content: "";
   background-color: white;
   height: 100px;
-  /* width: 100%; */
+  width: 100%;
 
   position: absolute;
 
@@ -46,12 +46,12 @@
 }
 
 .image-grid-wrapper::before {
-  /* top: -50px; */
-  inset: var(--y-offset) var(--x-offset) 0;
+  top: -50px;
+  /* inset: var(--y-offset) var(--x-offset) 0; */
 }
 
 .image-grid-wrapper::after {
-  /* bottom: -50px; */
-  inset: 0 var(--x-offset) var(--y-offset);
-  top: unset;
+  bottom: -50px;
+  /* inset: 0 var(--x-offset) var(--y-offset);
+  top: unset; */
 }
